@@ -234,6 +234,7 @@ html{scroll-padding-top:calc(var(--header-height) + 20px)}
 .education-school>img{width:72px;height:72px;object-fit:contain;flex-shrink:0}
 .education-school>div{min-width:0}
 .skill-card .school-name{font-size:20px;display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;font-weight:650;color:#353e47}
+.school-badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:4px;background:#fff0ad;color:#735b16;font-size:13px;font-weight:650;line-height:1.6;white-space:nowrap}
 .school-degree{font-size:16px;font-weight:400;color:#626a72}
 .skill-card .school-details{display:flex;flex-wrap:wrap;gap:0 10px;font-size:16px;line-height:1.7;margin-top:3px;color:#626a72}
 .school-details span{white-space:nowrap}
